@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-community>=0.3.0
+langchain-huggingface
+langchain-groq
+faiss-cpu
+PyPDF2
+sentence-transformers
+huggingface-hub
+tiktoken
